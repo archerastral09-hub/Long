@@ -21,7 +21,7 @@ l'Adresse ADN Gestion Transaction;11 boulevard de Strasbourg, 94130 Nogent-sur-M
 l'Adresse Agence Coeur de Ville;2 rue d'Alsace, 77420 Champs-sur-Marne;01 60 05 03 82;https://www.ladresse.com/agence/l-adresse-agence-coeur-de-ville/24;24
 l'Adresse Châtillon;48 Boulevard de Vanves, 92320 Châtillon;01 47 35 00 00;https://www.ladresse.com/agence/l-adresse-chatillon/26;26
 l'Adresse Torcy;40 rue de Paris, 77200 Torcy;01 64 12 12 12;https://www.ladresse.com/agence/l-adresse-torcy/27;27
-l'Adresse - Île de Nantes - Redon;7, rue Louis Blanc, 44200 Nantes;02 49 62 24 40;https://www.ladresse.com/agence/l-adresse-ile-de-nantes-redon/28;28
+l'Adresse Saint-Nicolas-de-Redon;48 bis avenue Jean-Burel, 44460 Saint-Nicolas-de-Redon;02 57 71 01 73;https://www.ladresse.com/agence/l-adresse-saint-nicolas-de-redon/28;28
 l'Adresse Logerim;28 rue de Savigny, 91390 Morsang-sur-Orge;01 69 46 41 61;https://www.ladresse.com/agence/l-adresse-logerim/31;31
 l'Adresse ST Sébastien sur Loire;13, avenue de la Martellière, 44230 Saint-Sébastien-sur-Loire;02 40 80 52 30;https://www.ladresse.com/agence/l-adresse-st-sebastien-sur-loire/33;33
 l'Adresse Narbonne;2 Boulevard Frédéric Mistral, 11100 Narbonne;04 68 75 09 90;https://www.ladresse.com/agence/l-adresse-narbonne/34;34
@@ -31,7 +31,7 @@ l'Adresse Le Touquet;53 Rue de Moscou, 62520 Le Touquet-Paris-Plage;03 21 05 60 
 l'Adresse - CHRISTOPHE IMMOBILIER;35 avenue du Général de Gaulle, 83260 La Crau;04 94 66 77 33;https://www.ladresse.com/agence/l-adresse-christophe-immobilier/38;38
 l'Adresse - Saint Maur des Fossés;21 boulevard Maurice Berteaux, 94100 Saint-Maur-des-Fossés;01 42 83 60 61;https://www.ladresse.com/agence/l-adresse-saint-maur-des-fosses/39;39
 l'Adresse - Marguerittes;22 Avenue de Provence, 30320 Marguerittes;04 66 75 57 11;https://www.ladresse.com/agence/l-adresse-marguerittes/40;40
-l'Adresse Cabinet Roulland;7 avenue thiers, 06130 Grasse;04 93 36 09 19;https://www.ladresse.com/agence/l-adresse-cabinet-roulland/41;41
+l'Adresse Cabinet Roulland;9 avenue Thiers, 06130 Grasse;04 93 36 09 19;https://www.ladresse.com/agence/l-adresse-cabinet-roulland/41;41
 l'Adresse - Bourg en Bresse ML JOUVENT Immobilier;48 Bis Boulevard de Brou, 01000 Bourg-en-Bresse;04 74 45 06 00;https://www.ladresse.com/agence/l-adresse-bourg-en-bresse-ml-jouvent-immobilier/44;44
 l'Adresse - Vitry sur Seine;125, Avenue Paul Vaillant Couturier, 94400 Vitry-sur-Seine;01 55 53 20 00;https://www.ladresse.com/agence/l-adresse-vitry-sur-seine/45;45
 l'Adresse Boissière;125 bis boulevard de la Boissière, 93100 Montreuil;01 48 36 48 48;https://www.ladresse.com/agence/l-adresse-boissiere/46;46
@@ -200,7 +200,7 @@ l'Adresse Carquefou;2 rue Harrouys, 44470 Carquefou;02 40 52 75 75;https://www.l
 l'Adresse PRAYSSAC - Agence FAVORY;2 Avenue du Colonel Pardes, 46220 Prayssac;05 65 36 54 19;https://www.ladresse.com/agence/l-adresse-prayssac-agence-favory/264;264
 l'Adresse Tournon d Agenais;35 route d'AGEN, 47370 Tournon-d'Agenais;05 24 32 40 82;https://www.ladresse.com/agence/l-adresse-tournon-d-agenais/266;266
 l'Adresse Montaigu;54 rue Saint Nicolas, 85600 Montaigu;02 49 62 17 89;https://www.ladresse.com/agence/l-adresse-montaigu/267;267
-l'Adresse Cabinet Roulland Cagnes;90 chemin du Val Fleuri, 06800 Cagnes-sur-Mer;07 71 54 24 15;https://www.ladresse.com/agence/l-adresse-cabinet-roulland-cagnes/268;268
+l'Adresse Cabinet Roulland Cagnes;130 Avenue de Nice, 06800 Cagnes-sur-Mer;07 71 54 24 15;https://www.ladresse.com/agence/l-adresse-cabinet-roulland-cagnes/268;268
 l'Adresse- Carmaux Patrimoine Immobilier;1 bis Avenue Jean Jaurès, 81400 Carmaux;05 63 36 40 50;https://www.ladresse.com/agence/l-adresse-carmaux-patrimoine-immobilier/269;269
 l'Adresse ACI Ajaccio;44 cours Napoléon, 20000 Ajaccio;04 95 10 33 83;https://www.ladresse.com/agence/l-adresse-aci-ajaccio/270;270
 l'Adresse Aero Immobilier;2 Allée de la Corrèze, 31770 Colomiers;05 61 78 51 73;https://www.ladresse.com/agence/l-adresse-aero-immobilier/271;271
