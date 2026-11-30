@@ -645,10 +645,10 @@
   },
   {
     "id": "122",
-    "nom": "l'Adresse ONZAIN",
-    "adresse": "22 Grande Rue, 41150 Onzain",
+    "nom": "l'Adresse Veuzain-sur-Loire",
+    "adresse": "22 Grande Rue, 41150 Veuzain-sur-Loire",
     "telephone": "02 54 20 88 89",
-    "url": "https://www.ladresse.com/agence/l-adresse-onzain/122"
+    "url": "https://www.ladresse.com/agence/l-adresse-veuzain-sur-loire/122"
   },
   {
     "id": "123",
@@ -1015,13 +1015,6 @@
     "url": "https://www.ladresse.com/agence/l-adresse-arago-immobilier/189"
   },
   {
-    "id": "190",
-    "nom": "l'Adresse - Agence la Corniche",
-    "adresse": "4, corniche de Neuburg, 34200 Sète",
-    "telephone": "04 67 51 60 20",
-    "url": "https://www.ladresse.com/agence/l-adresse-agence-la-corniche/190"
-  },
-  {
     "id": "191",
     "nom": "l'Adresse - Agence le Dauphin",
     "adresse": "8, quai de la résistance, 34200 Sète",
@@ -1282,10 +1275,10 @@
   },
   {
     "id": "245",
-    "nom": "l'Adresse Thouarcé",
-    "adresse": "3 Boulevard de la République, 49380 Thouarcé",
+    "nom": "l'Adresse Bellevigne-en-Layon",
+    "adresse": "3 Boulevard de la République, 49380 Bellevigne-en-Layon",
     "telephone": "02 41 80 92 33",
-    "url": "https://www.ladresse.com/agence/l-adresse-thouarce/245"
+    "url": "https://www.ladresse.com/agence/l-adresse-bellevigne-en-layon/245"
   },
   {
     "id": "246",
@@ -1304,7 +1297,7 @@
   {
     "id": "248",
     "nom": "l'Adresse Chateauneuf",
-    "adresse": "Centre Commercial Ma Campagne, 49330 Châteauneuf-sur-Sarthe",
+    "adresse": "Centre Commercial Ma Campagne, 49330 Les Hauts d'Anjou",
     "telephone": "02 41 18 59 50",
     "url": "https://www.ladresse.com/agence/l-adresse-chateauneuf/248"
   },
@@ -1526,13 +1519,6 @@
     "url": "https://www.ladresse.com/agence/l-adresse-ballancourt/288"
   },
   {
-    "id": "289",
-    "nom": "l'Adresse ANJOU-MAINE siège administratif",
-    "adresse": "8 rue de la Claie, 49070 Beaucouzé",
-    "telephone": "02 41 25 05 05",
-    "url": "https://www.ladresse.com/agence/l-adresse-anjou-maine-siege-administratif/289"
-  },
-  {
     "id": "290",
     "nom": "l'Adresse - Gaillac Patrimoine Immobilier",
     "adresse": "40 rue Portal ., 81600 Gaillac",
@@ -1604,10 +1590,10 @@
   },
   {
     "id": "308",
-    "nom": "l'Adresse ST SYLVAIN D'ANJOU",
-    "adresse": "14 Bis rue Emmanuel Voisin, 49480 Saint-Sylvain-d'Anjou",
+    "nom": "l'Adresse Verrières-en-Anjou",
+    "adresse": "14 Bis rue Emmanuel Voisin, 49112 Verrières-en-Anjou",
     "telephone": "02 41 76 29 89",
-    "url": "https://www.ladresse.com/agence/l-adresse-st-sylvain-d-anjou/308"
+    "url": "https://www.ladresse.com/agence/l-adresse-verrieres-en-anjou/308"
   },
   {
     "id": "309",
@@ -2030,20 +2016,6 @@
     "url": "https://www.ladresse.com/agence/l-adresse-orsay/390"
   },
   {
-    "id": "391",
-    "nom": "l'Adresse Toulouse Côte Pavée",
-    "adresse": "9, avenue Jean Chaubert, 31500 Toulouse",
-    "telephone": "05 61 24 85 54",
-    "url": "https://www.ladresse.com/agence/l-adresse-toulouse-cote-pavee/391"
-  },
-  {
-    "id": "392",
-    "nom": "l'Adresse Amiens",
-    "adresse": "357 Boulevard Saint-Quentin, 80000 Amiens",
-    "telephone": "03 75 00 79 87",
-    "url": "https://www.ladresse.com/agence/l-adresse-amiens/392"
-  },
-  {
     "id": "393",
     "nom": "l'Adresse Bourges",
     "adresse": "1 boulevard de Juranville, 18000 Bourges",
@@ -2189,13 +2161,6 @@
     "adresse": "69 Bis Avenue des Pyrénées, 31830 Plaisance-du-Touch",
     "telephone": "05 34 56 01 73",
     "url": "https://www.ladresse.com/agence/l-adresse-immobilier-plaisance-du-touch/414"
-  },
-  {
-    "id": "415",
-    "nom": "l'Adresse Immobilier - Tournefeuille",
-    "adresse": "8 Bd Eugène Montel, 31170 Tournefeuille",
-    "telephone": "05 34 56 01 73",
-    "url": "https://www.ladresse.com/agence/l-adresse-immobilier-tournefeuille/415"
   },
   {
     "id": "416",
